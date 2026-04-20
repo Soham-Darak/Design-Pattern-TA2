@@ -68,7 +68,7 @@ Additionally:
 
 ## 🏗️ Project Structure
 
-\`\`\`
+```
 project-root/
 │
 ├── assets/
@@ -90,7 +90,7 @@ project-root/
 │   └── AssetLoader.java
 │
 └── Main.java (optional entry point)
-\`\`\`
+```
 
 ---
 
